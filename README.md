@@ -53,6 +53,7 @@
 
 #### Email Verification
 - [Kickbox](https://kickbox.com)
+- [ZeroBounce](https://www.zerobounce.net)
 
 #### Lead Generation
 - [Optinmonster](http://optinmonster.com)
