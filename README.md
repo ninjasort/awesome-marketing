@@ -171,6 +171,7 @@
 - [AddThis](http://www.addthis.com/)
 - [Narrow](http://narrow.io/)
 - [LinkPost](https://linkpost.gg) - AI-powered LinkedIn post writer that predicts virality before publishing using 1M+ posts and 300+ factors.
+- [Spreadcast](https://spreadcast.app) - Social media scheduler and marketing automation tool. Schedule posts to Instagram, TikTok, LinkedIn, Facebook, Threads, YouTube, Pinterest and more from one calendar, or let it make branded posts for you.
 
 #### Communities & Blogs
 - [Growth Hackers](https://growthhackers.com/)
