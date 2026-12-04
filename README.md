@@ -192,6 +192,7 @@
 - [CoSchedule](http://coschedule.com)
 - [NinjaOutreach](https://ninjaoutreach.com/)
 - [Contento](https://contento.marketing)
+- [UGC Rates Calculator](https://ugcratescalculator.com) - Free UGC pricing calculator and 2026 creator rate benchmark for short-form videos, usage rights, and whitelisting.
 
 #### Online Courses
 - [Zippy Courses](https://zippycourses.com/)
