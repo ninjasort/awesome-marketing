@@ -61,6 +61,7 @@
 - [Close.io](http://close.io/)
 - [Salesloft](https://salesloft.com/)
 - [Saleswhale](https://www.saleswhale.com/)
+- [MimikFlow](https://mimikflow.com/) - AI SDR that finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and books meetings.
 
 #### Growth Engines
 - [Click Funnels](https://www.clickfunnels.com/)
