@@ -42,6 +42,7 @@
 - [MailerLite](https://mailerlite.com)
 - [SendinBlue](http://sendinblue.com/)
 - [Sendy](https://sendy.co/)
+- [EmailTimer.app](https://emailtimer.app/) - Live countdown timers, polls and personalised images that work in any email platform. Free plan.
 
 #### Email Prospecting
 - [Reply](http://replyapp.io)
