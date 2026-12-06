@@ -202,6 +202,7 @@
 
 #### Videos
 - [Explainify](http://explainify.com/)
+- [Kling AI](https://kling.ai/)
 
 #### Design
 - [Design Feed](http://designfeed.io/gg/?source=direct)
