@@ -50,6 +50,7 @@
 - [Voila Norbert](https://www.voilanorbert.com/)
 - [Anymail Finder](https://anymailfinder.com/)
 - [Aeroleads](https://aeroleads.com/)
+- [EasyLeadCloud](https://easyleadcloud.com/) - B2B contact database with live DNS MX-verified emails, direct phone numbers, and bulk CSV exports.
 
 #### Email Verification
 - [Kickbox](https://kickbox.com)
