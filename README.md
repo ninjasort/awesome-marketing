@@ -53,6 +53,7 @@
 
 #### Email Verification
 - [Kickbox](https://kickbox.com)
+- [BuyerNova Domain Email Health Checker](https://buyernova.com/tools/domain-health-checker) - Free, no-login browser tool to check domain MX, SPF, DKIM, and DMARC records plus email deliverability readiness.
 
 #### Lead Generation
 - [Optinmonster](http://optinmonster.com)
