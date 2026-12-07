@@ -154,6 +154,8 @@
 - [FullStory](https://www.fullstory.com/)
 - [Mixpanel](https://mixpanel.com/)
 
+- [Geo Test Sample Size Calculator](https://marketingtriangulation.com/tools/geo-test-sample-size-calculator) - Free calculator that checks whether a geo holdout test has enough conversion volume to detect a given lift.
+
 #### Customers
 - [Intercom](https://www.google.com/analytics/)
 - [Sonar](https://www.sendsonar.com/)
