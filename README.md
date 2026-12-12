@@ -70,6 +70,7 @@
 
 #### Affiliate Programs
 - [Clickbank](http://www.clickbank.com/)
+- [AffiliateTable](https://affiliatetable.com/) - Free directory of affiliate programs with commission, cookie length, who can join and payout, each fact linked to its source and dated.
 
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
