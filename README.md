@@ -171,6 +171,7 @@
 - [AddThis](http://www.addthis.com/)
 - [Narrow](http://narrow.io/)
 - [LinkPost](https://linkpost.gg) - AI-powered LinkedIn post writer that predicts virality before publishing using 1M+ posts and 300+ factors.
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-post subreddit rule & flair checks, logged-out visibility verification, and 48-hour retention refunds.
 
 #### Communities & Blogs
 - [Growth Hackers](https://growthhackers.com/)
