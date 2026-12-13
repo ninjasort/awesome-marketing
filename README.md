@@ -123,6 +123,7 @@
 
 #### Legal
 - [Shakelaw](https://www.shakelaw.com)
+- [Proofile Business Due Diligence](https://proofile.ai/diligence) - Automated 60-second public-records due diligence dossiers for vetting agencies, clients, and partners before signing contracts (free Risk Grade preview).
 
 #### Online Courses
 - [Teachable](https://teachable.com/)
