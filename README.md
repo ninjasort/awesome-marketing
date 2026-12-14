@@ -180,6 +180,7 @@
 - [Reddit](https://www.reddit.com/)
 
 #### Writing Tools
+- [Best IG Captions](https://bestigcaptions.com/) - Free Instagram caption, hashtag, font and username tools for creators.
 - [Byword 2](https://bywordapp.com)
 - [Grammarly](https://www.grammarly.com)
 - [Headline Analyzer](http://coschedule.com/headline-analyzer)
