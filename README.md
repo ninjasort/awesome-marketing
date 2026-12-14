@@ -52,6 +52,7 @@
 - [Aeroleads](https://aeroleads.com/)
 
 #### Email Verification
+- [Email Validation LLC](https://email-validation.org/)
 - [Kickbox](https://kickbox.com)
 
 #### Lead Generation
