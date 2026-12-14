@@ -3,6 +3,7 @@
 #### Awesome Links
 - [Startup Stash](http://startupstash.com/)
 - [Marketing Manager Jobs](https://marketingmanagerjobs.com/) - Curated job board for marketing manager-level roles, including remote, salary, role, and location-specific listings.
+- [Noetio AI Marketing Tools](https://noetio.com/ai-marketing-tools) - Directory of 770+ AI marketing tools, with price, free plan and features from each vendor's own site.
 
 #### Trends
 - [Buzzsumo](http://buzzsumo.com/)
