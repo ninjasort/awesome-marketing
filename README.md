@@ -74,6 +74,7 @@
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
 - [Google AdSense](https://www.google.com/adsense/start/#?modal_active=none)
+- [AdWiz](https://adwiz.app) - Finds the longest-running winning Meta ads in an ecommerce brand's niche and clones them into new video and image ads for its product.
 
 #### Drip Campaigns
 - [Drip](https://www.getdrip.com/)
