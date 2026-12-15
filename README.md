@@ -96,6 +96,7 @@
 
 #### E-Commerce Tools
 - [Shopify](https://www.shopify.com/)
+- [TouchDrop](https://touchdrop.co/) - Automated direct-mail postcards triggered from Shopify and Klaviyo flows across the US, UK, Australia, and Europe with unique QR and discount ROAS tracking.
 - [Gumroad](https://gumroad.com/)
 - [E-Junkie](http://www.e-junkie.com/)
 - [FetchApp](http://www.fetchapp.com/)
