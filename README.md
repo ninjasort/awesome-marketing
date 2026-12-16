@@ -83,6 +83,7 @@
 - [Hull](https://www.hull.io/)
 - [SocialGrep](https://socialgrep.com/)
 - [IFTTT](https://ifttt.com/)
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Zero-API-key MCP server (`https://mcpmails.com/mcp/physical`, 19 tools) for AI-agent direct mail: photo postcards ($1.99), First-Class letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail ($12.99), and USPS EDDM neighborhood drops via Stripe Checkout or HTTP x402 Base USDC.
 - [Zapier](https://zapier.com/)
 - [Buffer](https://buffer.com)
 - [Hootsuite](https://hootsuite.com)
