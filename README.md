@@ -56,6 +56,7 @@
 
 #### Lead Generation
 - [Optinmonster](http://optinmonster.com)
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP (`https://api.traxy.ai/api/v1/mcp`), and automate LinkedIn and email outbound.
 
 #### Sales
 - [Close.io](http://close.io/)
