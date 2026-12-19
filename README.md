@@ -87,6 +87,7 @@
 - [Buffer](https://buffer.com)
 - [Hootsuite](https://hootsuite.com)
 - [Meet Edgar](https://meetedgar.com/)
+- [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
 
 #### Landing Pages
 - [LeadPages](https://www.leadpages.net)
