@@ -56,6 +56,7 @@
 
 #### Lead Generation
 - [Optinmonster](http://optinmonster.com)
+- [Wildcard](https://trywildcard.ai) - Identifies the humans and the buyers behind AI agents visiting a B2B website.
 
 #### Sales
 - [Close.io](http://close.io/)
