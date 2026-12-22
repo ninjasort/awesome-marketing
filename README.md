@@ -82,6 +82,7 @@
 - [Infusionsoft](http://www.infusionsoft.com/home2)
 - [Hull](https://www.hull.io/)
 - [SocialGrep](https://socialgrep.com/)
+- [PostEverywhere](https://posteverywhere.ai/) - Cross-platform social media scheduling and publishing automation.
 - [IFTTT](https://ifttt.com/)
 - [Zapier](https://zapier.com/)
 - [Buffer](https://buffer.com)
