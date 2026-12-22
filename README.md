@@ -74,6 +74,7 @@
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
 - [Google AdSense](https://www.google.com/adsense/start/#?modal_active=none)
+- [Sprites](https://www.sprites.ai) - AI ads agent that makes and runs ads on Google, Meta, LinkedIn, TikTok, Microsoft and Reddit
 
 #### Drip Campaigns
 - [Drip](https://www.getdrip.com/)
