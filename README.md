@@ -87,6 +87,7 @@
 - [Buffer](https://buffer.com)
 - [Hootsuite](https://hootsuite.com)
 - [Meet Edgar](https://meetedgar.com/)
+- [Sofia](https://www.sofia-post.com/en)
 
 #### Landing Pages
 - [LeadPages](https://www.leadpages.net)
