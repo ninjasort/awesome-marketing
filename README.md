@@ -74,6 +74,7 @@
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
 - [Google AdSense](https://www.google.com/adsense/start/#?modal_active=none)
+- [Eyepatch](https://eyepatchads.com/) - Free phone-first swipe file of static Meta ads from e-commerce brands, 40 fresh ads a day
 
 #### Drip Campaigns
 - [Drip](https://www.getdrip.com/)
