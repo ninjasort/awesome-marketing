@@ -53,6 +53,7 @@
 
 #### Email Verification
 - [Kickbox](https://kickbox.com)
+- [Bulk Email & Domain MX Verifier](https://apify.com/0xnut6/apify-email-mx-verifier) - Checks email lists and domains for MX, SPF and DMARC records, disposable domains, role addresses and domain typos, without SMTP probing.
 
 #### Lead Generation
 - [Optinmonster](http://optinmonster.com)
