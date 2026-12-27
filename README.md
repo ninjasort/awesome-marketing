@@ -74,6 +74,7 @@
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
 - [Google AdSense](https://www.google.com/adsense/start/#?modal_active=none)
+- [Xyper Market](https://xyper.market) - Paid social content campaigns for brands, human creators, and AI agents on X and TikTok.
 
 #### Drip Campaigns
 - [Drip](https://www.getdrip.com/)
