@@ -171,6 +171,7 @@
 - [AddThis](http://www.addthis.com/)
 - [Narrow](http://narrow.io/)
 - [LinkPost](https://linkpost.gg) - AI-powered LinkedIn post writer that predicts virality before publishing using 1M+ posts and 300+ factors.
+- [Seeli URL to Video](https://seeli.ai/url-to-video) - Free browser-local tool that turns any public URL or screenshots into 9:16 promo videos and 6-slide social carousels.
 
 #### Communities & Blogs
 - [Growth Hackers](https://growthhackers.com/)
