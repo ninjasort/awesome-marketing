@@ -87,6 +87,7 @@
 - [Buffer](https://buffer.com)
 - [Hootsuite](https://hootsuite.com)
 - [Meet Edgar](https://meetedgar.com/)
+- [PostedBoss](https://postedboss.pages.dev/founding-agency) - Posts to many client accounts and returns each live link, or the reason a network refused the post.
 
 #### Landing Pages
 - [LeadPages](https://www.leadpages.net)
