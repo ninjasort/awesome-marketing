@@ -73,6 +73,7 @@
 
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
+- [AdPack](https://adpack.crisplo.com/) - Local-first Chrome Side Panel and free web tools for Meta Ad Library creative briefs and offline ZIP archives.
 - [Google AdSense](https://www.google.com/adsense/start/#?modal_active=none)
 
 #### Drip Campaigns
