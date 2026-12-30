@@ -120,6 +120,7 @@
 - [Bonsai](https://www.hellobonsai.com/)
 - [Freshbooks](https://www.freshbooks.com/)
 - [Hurdlr](https://hurdlr.com/)
+- [WareRushAI](https://warerushai.com)
 
 #### Legal
 - [Shakelaw](https://www.shakelaw.com)
