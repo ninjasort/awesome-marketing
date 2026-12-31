@@ -248,3 +248,5 @@
 - [Typeform](https://www.typeform.com/)
 - [Proved](https://proved.co/)
 - [User Testing](https://www.usertesting.com/)
+
+- [AI Growth Copilot](https://neocortexai.in/ai-growth-copilot) - Chrome extension for multi-platform social media distribution across Reddit, LinkedIn, and X with built-in GEO/SEO audits.
