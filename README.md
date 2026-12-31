@@ -31,6 +31,7 @@
 
 ##### Optimization
 - [Pingdom](http://tools.pingdom.com/fpt/)
+- [OES DIGITAL Brand SERP Scorecard](https://oesalgo.com/brand-serp-ai-scorecard-en.html) - Free live domain probe for technical SEO, Brand SERP defense, and AI search visibility
 
 #### Email Marketing
 - [Mailchimp](http://mailchimp.com/)
