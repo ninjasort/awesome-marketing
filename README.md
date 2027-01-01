@@ -157,6 +157,7 @@
 #### Customers
 - [Intercom](https://www.google.com/analytics/)
 - [Sonar](https://www.sendsonar.com/)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, feature voting, public roadmaps, and changelogs.
 
 #### Social
 - [Twitter](https://twitter.com/)
