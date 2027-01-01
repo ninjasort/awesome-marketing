@@ -70,6 +70,7 @@
 
 #### Affiliate Programs
 - [Clickbank](http://www.clickbank.com/)
+- [AffiliList](https://www.affililist.com) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
