@@ -2,6 +2,7 @@
 
 #### Awesome Links
 - [Startup Stash](http://startupstash.com/)
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for marketing agencies with wholesale pricing and margin calculator
 - [Marketing Manager Jobs](https://marketingmanagerjobs.com/) - Curated job board for marketing manager-level roles, including remote, salary, role, and location-specific listings.
 
 #### Trends
