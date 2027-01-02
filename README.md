@@ -74,6 +74,7 @@
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
 - [Google AdSense](https://www.google.com/adsense/start/#?modal_active=none)
+- [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=example) - Test Google Ads negative keywords against search terms in broad, phrase and exact match.
 
 #### Drip Campaigns
 - [Drip](https://www.getdrip.com/)
