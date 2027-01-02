@@ -28,6 +28,7 @@
 ##### Advertising
 - [OpenX](http://openx.com/)
 - [BrightRoll](https://brightroll.com/)
+- [SponsorRadar](https://www.sponsorradar.io) - Podcast and newsletter sponsorship intelligence directory with 5,000+ indexed shows, active sponsor renewal tracking, and CPM rate benchmarks
 
 ##### Optimization
 - [Pingdom](http://tools.pingdom.com/fpt/)
