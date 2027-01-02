@@ -74,6 +74,7 @@
 #### Advertising
 - [Google AdWords](http://www.google.com/adwords/)
 - [Google AdSense](https://www.google.com/adsense/start/#?modal_active=none)
+- [Synter](https://synterai.com/mcp) - Open-source (MIT) Universal Ads MCP and platform for cross-channel reporting, tracking audits, and approval-gated campaign management across 30+ ad networks (Google, Meta, LinkedIn, Microsoft, Reddit, TikTok).
 
 #### Drip Campaigns
 - [Drip](https://www.getdrip.com/)
